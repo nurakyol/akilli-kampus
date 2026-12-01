@@ -21,12 +21,14 @@ Mobil Programlama dersi laboratuvar föyü kapsamında React Native ve Expo (Jav
 ## Özellikler
 
 ### Temel Özellikler
+
 - **Ana Sayfa (`app/index.js`)**: Uygulama özeti, durum istatistikleri (Toplam, Bekleyen, İşlemde, Çözüldü) ve sayfa geçişleri.
 - **Yeni Bildirim (`app/yeni-bildirim.js`)**: Kameradan fotoğraf çekme veya galeriden seçme, izin kontrolü, GPS koordinatı ve adres alma, kategori seçimi, titreşimli kayıt.
 - **Bildirimlerim (`app/bildirimler.js`)**: `FlatList` ile listeleme, başlık ve açıklamaya göre arama, kategoriye göre filtreleme.
 - **Bildirim Detayı (`app/bildirim/[id].js`)**: Fotoğraf, açıklama, tarih, konum ve `MapView` üzerinde konum işaretçisi, Google Maps'te açma ve bildirim silme.
 
 ### Ek Geliştirme Görevleri (Adım 14)
+
 1. **Bildirim Durumu Güncelleme**: Detay sayfasından bildirim durumunu `Beklemede`, `İşlemde` veya `Çözüldü` olarak güncelleme ve ana sayfa istatistiklerinin otomatik yenilenmesi.
 2. **Tüm Bildirimleri Tek Haritada Gösterme (`app/kampus-haritasi.js`)**: Kayıtlı tüm bildirimlerin kategorilere göre renklendirilmiş `Marker` işaretçileri ile tek haritada görüntülenmesi.
 3. **Bildirim Paylaşma**: Detay sayfasından React Native `Share` API ile bildirim bilgilerini ve Google Maps konum bağlantısını paylaşma.
@@ -43,7 +45,3 @@ Aynı ağda bağlantı sorunu yaşanırsa tünel modu kullanılabilir:
 ```bash
 npx expo start --go --tunnel
 ```
-
-## Ekran Görüntüleri
-
-> Teslim öncesinde fiziksel cihaz (Expo Go) üzerinden alınan ekran görüntülerini buraya ekleyebilirsiniz (kişisel veri veya izinsiz kişi fotoğrafı içermemesine dikkat ediniz).
